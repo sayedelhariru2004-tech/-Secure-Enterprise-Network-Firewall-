@@ -238,12 +238,4 @@ The project demonstrates practical knowledge of:
 - Network Security
 - Troubleshooting
 
----
 
-
-
-LinkedIn: https://linkedin.com/in/naga-surendra
-
----
-
-⭐ If you found this project useful, consider giving it a star.
