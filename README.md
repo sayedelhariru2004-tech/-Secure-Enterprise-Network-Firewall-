@@ -240,13 +240,7 @@ The project demonstrates practical knowledge of:
 
 ---
 
-## 👨‍💻 Author
 
-**Surendra Pepakayala**
-
-**Network Associate | CCNA | Network Security Enthusiast**
-
-GitHub: https://github.com/suri041
 
 LinkedIn: https://linkedin.com/in/naga-surendra
 
